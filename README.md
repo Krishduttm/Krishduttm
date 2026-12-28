@@ -1,10 +1,5 @@
-- 👋 Hi, I’m @Krishduttm
-- 👀 I’m interested in ... Blockchain development,web development!
-- 🌱 I’m currently learning ... Blockchain, Data Science and React!
-- 💞️ I’m looking to collaborate on ... projects regarding blockchain (smart contract writing, front-end(React.js))
-- 📫 How to reach me ... email me on krishna19051@ece.ssn.edu.in
+Hi, I'm Krishna, a backend engineer in Bangalore.
 
-<!---
-Krishduttm/Krishduttm is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- Senior Software Engineer at Finbox, previously at SurveySparrow
+- Open-source contributor to [Lusor](https://github.com/lusor-ai/lusor), an AI mobile agent: 4 bug fixes and a BookMyShow skill in [v0.7.11](https://github.com/lusor-ai/lusor/blob/main/CHANGELOG.md)
+- Contact: krishnadutt131@gmail.com
